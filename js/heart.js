@@ -1,0 +1,1 @@
+var scale = 10; // atau heartSize = 15
